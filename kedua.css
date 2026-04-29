@@ -1,0 +1,30 @@
+body {
+    background-color: #000;
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.heart-container {
+    position: relative;
+    width: 300px;
+    height: 300px;
+    animation: heart-beat 1.5s infinite ease-in-out;
+}
+
+.love-text {
+    position: absolute;
+    color: #ff69b4;
+    font-family: 'Arial', sans-serif;
+    font-size:12px;
+    white-space: nowrap;
+    text-shadow: 0 0 5px #ff69b4;
+}
+
+@keyframes heart-beat {
+    0%, 100% { transform: scale(1);}
+    50% { transform: scale(1.1);}
+}
